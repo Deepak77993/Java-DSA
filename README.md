@@ -19,6 +19,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | [0875-koko-eating-bananas](https://github.com/Deepak77993/Java-DSA/tree/master/0875-koko-eating-bananas) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Deepak77993/Java-DSA/tree/master/1019-next-greater-node-in-linked-list) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Deepak77993/Java-DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1929-concatenation-of-array](https://github.com/Deepak77993/Java-DSA/tree/master/1929-concatenation-of-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Deepak77993/Java-DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Bit Manipulation
 |  |
@@ -93,6 +94,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | ------- |
 | [0682-baseball-game](https://github.com/Deepak77993/Java-DSA/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/Deepak77993/Java-DSA/tree/master/0844-backspace-string-compare) |
+| [1929-concatenation-of-array](https://github.com/Deepak77993/Java-DSA/tree/master/1929-concatenation-of-array) |
 ## Monotonic Stack
 |  |
 | ------- |
