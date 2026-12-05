@@ -137,6 +137,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | [0326-power-of-three](https://github.com/Deepak77993/Java-DSA/tree/master/0326-power-of-three) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Deepak77993/Java-DSA/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2469-convert-the-temperature](https://github.com/Deepak77993/Java-DSA/tree/master/2469-convert-the-temperature) |
+| [2652-sum-multiples](https://github.com/Deepak77993/Java-DSA/tree/master/2652-sum-multiples) |
 ## Binary Search
 |  |
 | ------- |
