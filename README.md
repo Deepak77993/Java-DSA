@@ -21,6 +21,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Deepak77993/Java-DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1929-concatenation-of-array](https://github.com/Deepak77993/Java-DSA/tree/master/1929-concatenation-of-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Deepak77993/Java-DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2798-number-of-employees-who-met-the-target](https://github.com/Deepak77993/Java-DSA/tree/master/2798-number-of-employees-who-met-the-target) |
 ## Bit Manipulation
 |  |
 | ------- |
