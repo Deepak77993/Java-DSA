@@ -29,6 +29,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | ------- |
 | [0137-single-number-ii](https://github.com/Deepak77993/Java-DSA/tree/master/0137-single-number-ii) |
 | [0231-power-of-two](https://github.com/Deepak77993/Java-DSA/tree/master/0231-power-of-two) |
+| [0338-counting-bits](https://github.com/Deepak77993/Java-DSA/tree/master/0338-counting-bits) |
 ## Linked List
 |  |
 | ------- |
@@ -70,6 +71,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Deepak77993/Java-DSA/tree/master/0005-longest-palindromic-substring) |
+| [0338-counting-bits](https://github.com/Deepak77993/Java-DSA/tree/master/0338-counting-bits) |
 ## Manacher
 |  |
 | ------- |
