@@ -144,6 +144,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | [0012-integer-to-roman](https://github.com/Deepak77993/Java-DSA/tree/master/0012-integer-to-roman) |
 | [0069-sqrtx](https://github.com/Deepak77993/Java-DSA/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/Deepak77993/Java-DSA/tree/master/0231-power-of-two) |
+| [0263-ugly-number](https://github.com/Deepak77993/Java-DSA/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/Deepak77993/Java-DSA/tree/master/0326-power-of-three) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Deepak77993/Java-DSA/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1688-count-of-matches-in-tournament](https://github.com/Deepak77993/Java-DSA/tree/master/1688-count-of-matches-in-tournament) |
