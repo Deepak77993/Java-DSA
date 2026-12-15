@@ -37,6 +37,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | [0061-rotate-list](https://github.com/Deepak77993/Java-DSA/tree/master/0061-rotate-list) |
 | [0092-reverse-linked-list-ii](https://github.com/Deepak77993/Java-DSA/tree/master/0092-reverse-linked-list-ii) |
 | [0206-reverse-linked-list](https://github.com/Deepak77993/Java-DSA/tree/master/0206-reverse-linked-list) |
+| [0445-add-two-numbers-ii](https://github.com/Deepak77993/Java-DSA/tree/master/0445-add-two-numbers-ii) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Deepak77993/Java-DSA/tree/master/1019-next-greater-node-in-linked-list) |
 ## Recursion
 |  |
@@ -83,6 +84,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | [0094-binary-tree-inorder-traversal](https://github.com/Deepak77993/Java-DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Deepak77993/Java-DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Deepak77993/Java-DSA/tree/master/0145-binary-tree-postorder-traversal) |
+| [0445-add-two-numbers-ii](https://github.com/Deepak77993/Java-DSA/tree/master/0445-add-two-numbers-ii) |
 | [0496-next-greater-element-i](https://github.com/Deepak77993/Java-DSA/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/Deepak77993/Java-DSA/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Deepak77993/Java-DSA/tree/master/0739-daily-temperatures) |
@@ -146,6 +148,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | [0231-power-of-two](https://github.com/Deepak77993/Java-DSA/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/Deepak77993/Java-DSA/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/Deepak77993/Java-DSA/tree/master/0326-power-of-three) |
+| [0445-add-two-numbers-ii](https://github.com/Deepak77993/Java-DSA/tree/master/0445-add-two-numbers-ii) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Deepak77993/Java-DSA/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1688-count-of-matches-in-tournament](https://github.com/Deepak77993/Java-DSA/tree/master/1688-count-of-matches-in-tournament) |
 | [2169-count-operations-to-obtain-zero](https://github.com/Deepak77993/Java-DSA/tree/master/2169-count-operations-to-obtain-zero) |
