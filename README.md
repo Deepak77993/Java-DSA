@@ -24,6 +24,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Deepak77993/Java-DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2574-left-and-right-sum-differences](https://github.com/Deepak77993/Java-DSA/tree/master/2574-left-and-right-sum-differences) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/Deepak77993/Java-DSA/tree/master/2798-number-of-employees-who-met-the-target) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/Deepak77993/Java-DSA/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -120,6 +121,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | [0012-integer-to-roman](https://github.com/Deepak77993/Java-DSA/tree/master/0012-integer-to-roman) |
 | [0387-first-unique-character-in-a-string](https://github.com/Deepak77993/Java-DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/Deepak77993/Java-DSA/tree/master/0496-next-greater-element-i) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/Deepak77993/Java-DSA/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Queue
 |  |
 | ------- |
@@ -128,6 +130,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Deepak77993/Java-DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/Deepak77993/Java-DSA/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Greedy
 |  |
 | ------- |
