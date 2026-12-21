@@ -70,6 +70,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | [1544-make-the-string-great](https://github.com/Deepak77993/Java-DSA/tree/master/1544-make-the-string-great) |
 | [2000-reverse-prefix-of-word](https://github.com/Deepak77993/Java-DSA/tree/master/2000-reverse-prefix-of-word) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Deepak77993/Java-DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/Deepak77993/Java-DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Dynamic Programming
 |  |
 | ------- |
