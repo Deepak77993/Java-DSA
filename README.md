@@ -56,6 +56,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | [0005-longest-palindromic-substring](https://github.com/Deepak77993/Java-DSA/tree/master/0005-longest-palindromic-substring) |
 | [0061-rotate-list](https://github.com/Deepak77993/Java-DSA/tree/master/0061-rotate-list) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Deepak77993/Java-DSA/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/Deepak77993/Java-DSA/tree/master/0392-is-subsequence) |
 | [0844-backspace-string-compare](https://github.com/Deepak77993/Java-DSA/tree/master/0844-backspace-string-compare) |
 | [2000-reverse-prefix-of-word](https://github.com/Deepak77993/Java-DSA/tree/master/2000-reverse-prefix-of-word) |
 ## String
@@ -66,6 +67,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | [0020-valid-parentheses](https://github.com/Deepak77993/Java-DSA/tree/master/0020-valid-parentheses) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Deepak77993/Java-DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/Deepak77993/Java-DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [0392-is-subsequence](https://github.com/Deepak77993/Java-DSA/tree/master/0392-is-subsequence) |
 | [0844-backspace-string-compare](https://github.com/Deepak77993/Java-DSA/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Deepak77993/Java-DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Deepak77993/Java-DSA/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
@@ -78,6 +80,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Deepak77993/Java-DSA/tree/master/0005-longest-palindromic-substring) |
 | [0338-counting-bits](https://github.com/Deepak77993/Java-DSA/tree/master/0338-counting-bits) |
+| [0392-is-subsequence](https://github.com/Deepak77993/Java-DSA/tree/master/0392-is-subsequence) |
 ## Manacher
 |  |
 | ------- |
