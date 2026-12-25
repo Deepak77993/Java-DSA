@@ -160,6 +160,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | [0263-ugly-number](https://github.com/Deepak77993/Java-DSA/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/Deepak77993/Java-DSA/tree/master/0326-power-of-three) |
 | [0445-add-two-numbers-ii](https://github.com/Deepak77993/Java-DSA/tree/master/0445-add-two-numbers-ii) |
+| [0507-perfect-number](https://github.com/Deepak77993/Java-DSA/tree/master/0507-perfect-number) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Deepak77993/Java-DSA/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1688-count-of-matches-in-tournament](https://github.com/Deepak77993/Java-DSA/tree/master/1688-count-of-matches-in-tournament) |
 | [2169-count-operations-to-obtain-zero](https://github.com/Deepak77993/Java-DSA/tree/master/2169-count-operations-to-obtain-zero) |
