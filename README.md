@@ -17,6 +17,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | [0414-third-maximum-number](https://github.com/Deepak77993/Java-DSA/tree/master/0414-third-maximum-number) |
 | [0496-next-greater-element-i](https://github.com/Deepak77993/Java-DSA/tree/master/0496-next-greater-element-i) |
 | [0561-array-partition](https://github.com/Deepak77993/Java-DSA/tree/master/0561-array-partition) |
+| [0643-maximum-average-subarray-i](https://github.com/Deepak77993/Java-DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/Deepak77993/Java-DSA/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Deepak77993/Java-DSA/tree/master/0739-daily-temperatures) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Deepak77993/Java-DSA/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -254,4 +255,8 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Deepak77993/Java-DSA/tree/master/0074-search-a-2d-matrix) |
 | [1672-richest-customer-wealth](https://github.com/Deepak77993/Java-DSA/tree/master/1672-richest-customer-wealth) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/Deepak77993/Java-DSA/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
