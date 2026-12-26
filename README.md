@@ -7,6 +7,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Deepak77993/Java-DSA/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/Deepak77993/Java-DSA/tree/master/0016-3sum-closest) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Deepak77993/Java-DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Deepak77993/Java-DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0074-search-a-2d-matrix](https://github.com/Deepak77993/Java-DSA/tree/master/0074-search-a-2d-matrix) |
@@ -56,6 +57,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Deepak77993/Java-DSA/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/Deepak77993/Java-DSA/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/Deepak77993/Java-DSA/tree/master/0016-3sum-closest) |
 | [0061-rotate-list](https://github.com/Deepak77993/Java-DSA/tree/master/0061-rotate-list) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Deepak77993/Java-DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Deepak77993/Java-DSA/tree/master/0392-is-subsequence) |
@@ -148,6 +150,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Deepak77993/Java-DSA/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/Deepak77993/Java-DSA/tree/master/0016-3sum-closest) |
 | [0414-third-maximum-number](https://github.com/Deepak77993/Java-DSA/tree/master/0414-third-maximum-number) |
 | [0561-array-partition](https://github.com/Deepak77993/Java-DSA/tree/master/0561-array-partition) |
 ## Counting Sort
