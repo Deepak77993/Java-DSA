@@ -10,6 +10,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | [0016-3sum-closest](https://github.com/Deepak77993/Java-DSA/tree/master/0016-3sum-closest) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Deepak77993/Java-DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Deepak77993/Java-DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0053-maximum-subarray](https://github.com/Deepak77993/Java-DSA/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/Deepak77993/Java-DSA/tree/master/0074-search-a-2d-matrix) |
 | [0137-single-number-ii](https://github.com/Deepak77993/Java-DSA/tree/master/0137-single-number-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Deepak77993/Java-DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -88,6 +89,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Deepak77993/Java-DSA/tree/master/0005-longest-palindromic-substring) |
+| [0053-maximum-subarray](https://github.com/Deepak77993/Java-DSA/tree/master/0053-maximum-subarray) |
 | [0338-counting-bits](https://github.com/Deepak77993/Java-DSA/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Deepak77993/Java-DSA/tree/master/0392-is-subsequence) |
 ## Manacher
@@ -270,4 +272,8 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | [0643-maximum-average-subarray-i](https://github.com/Deepak77993/Java-DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/Deepak77993/Java-DSA/tree/master/0904-fruit-into-baskets) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Deepak77993/Java-DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Deepak77993/Java-DSA/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
