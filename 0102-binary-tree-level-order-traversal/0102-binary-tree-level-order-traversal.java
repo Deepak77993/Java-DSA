@@ -14,39 +14,31 @@
  * }
  */
 class Solution {
-    static class pair{
-        TreeNode node;
-        int level;
-        pair(TreeNode node,int level){
-            this.node=node;
-            this.level=level;
-        }
-    }
     public List<List<Integer>> levelOrder(TreeNode root) {
-        List<List<Integer>> ans = new ArrayList<>();
-        
-        if(root == null) return ans;
+      List<List<Integer>> ans = new ArrayList<>();
+      if(root == null) return ans;
 
-        Queue<pair> q= new LinkedList<>();
+      Queue<TreeNode> q = new LinkedList<>();
+      q.offer(root);
 
-        q.offer(new pair(root,0));
-        ans.add(new ArrayList<>());
+      while(!q.isEmpty()){
+        int levelSize = q.size();
 
-        int currLevel =0;
+        List<Integer> temp = new ArrayList<>();
+        for(int i=0;i<levelSize;i++){
+            TreeNode node = q.poll();
 
-        while(!q.isEmpty()){
-            pair front = q.poll();
+            temp.add(node.val);
             
-            if(front.level != currLevel){
-                currLevel++;
-                ans.add(new ArrayList<>());
+            if(node.left != null){
+                q.offer(node.left);
             }
-            ans.get(currLevel).add(front.node.val);
-            
-            if(front.node.left != null) q.offer(new pair(front.node.left,front.level + 1));
-
-             if(front.node.right != null) q.offer(new pair(front.node.right,front.level + 1 ));
+            if(node.right != null){
+                q.offer(node.right);
+            }
         }
-        return ans;
+        ans.add(temp);
+      }
+      return ans;
     }
 }
