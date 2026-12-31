@@ -85,6 +85,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | [2000-reverse-prefix-of-word](https://github.com/Deepak77993/Java-DSA/tree/master/2000-reverse-prefix-of-word) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Deepak77993/Java-DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Deepak77993/Java-DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3894-traffic-signal-color](https://github.com/Deepak77993/Java-DSA/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -126,6 +127,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | [1688-count-of-matches-in-tournament](https://github.com/Deepak77993/Java-DSA/tree/master/1688-count-of-matches-in-tournament) |
 | [1929-concatenation-of-array](https://github.com/Deepak77993/Java-DSA/tree/master/1929-concatenation-of-array) |
 | [2169-count-operations-to-obtain-zero](https://github.com/Deepak77993/Java-DSA/tree/master/2169-count-operations-to-obtain-zero) |
+| [3894-traffic-signal-color](https://github.com/Deepak77993/Java-DSA/tree/master/3894-traffic-signal-color) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -182,6 +184,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | [2169-count-operations-to-obtain-zero](https://github.com/Deepak77993/Java-DSA/tree/master/2169-count-operations-to-obtain-zero) |
 | [2469-convert-the-temperature](https://github.com/Deepak77993/Java-DSA/tree/master/2469-convert-the-temperature) |
 | [2652-sum-multiples](https://github.com/Deepak77993/Java-DSA/tree/master/2652-sum-multiples) |
+| [3894-traffic-signal-color](https://github.com/Deepak77993/Java-DSA/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
