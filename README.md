@@ -181,6 +181,7 @@ My Data Structures and Algorithms journey using Java | LeetCode &amp; GeeksforGe
 | [0507-perfect-number](https://github.com/Deepak77993/Java-DSA/tree/master/0507-perfect-number) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Deepak77993/Java-DSA/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1688-count-of-matches-in-tournament](https://github.com/Deepak77993/Java-DSA/tree/master/1688-count-of-matches-in-tournament) |
+| [2119-a-number-after-a-double-reversal](https://github.com/Deepak77993/Java-DSA/tree/master/2119-a-number-after-a-double-reversal) |
 | [2169-count-operations-to-obtain-zero](https://github.com/Deepak77993/Java-DSA/tree/master/2169-count-operations-to-obtain-zero) |
 | [2469-convert-the-temperature](https://github.com/Deepak77993/Java-DSA/tree/master/2469-convert-the-temperature) |
 | [2652-sum-multiples](https://github.com/Deepak77993/Java-DSA/tree/master/2652-sum-multiples) |
